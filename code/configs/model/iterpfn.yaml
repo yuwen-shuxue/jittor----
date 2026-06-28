@@ -1,0 +1,9 @@
+__target__: IterativePFNModule
+frame_knn: 32
+feat_embedding_dim: 512
+num_modules: 4
+noise_decay: 4.0
+# inference
+predict_seed_k: 6
+predict_patch_size: 1000
+predict_patch_chunk: 16

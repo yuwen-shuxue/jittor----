@@ -1,0 +1,6 @@
+__target__: vm
+ckpt_save_dir: ../experiment_runs/_infer_tmp/checkpoints
+ckpt_save_name: checkpoint
+auto_resume: false
+keep_last_ckpt: 1
+ema_decay: 0.0

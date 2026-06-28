@@ -1,0 +1,12 @@
+mode: predict
+debug: false
+load_ckpt: ../checkpoints/seed2_ep87.pkl
+components:
+  data: predict_E030safe_localval
+  transform: predict
+  system: vm_infer
+  model: iterpfn
+writer:
+  __target__: vm
+  save_dir: ../outputs/infer/val/seed2_ep87
+  save_name: denoised

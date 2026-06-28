@@ -1,0 +1,35 @@
+# Python / editor noise
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Jittor and runtime caches
+.cache/
+.jittor*/
+jittor*/
+
+# Official datasets and generated local validation sets
+dataset_*/
+code/dataset_*/
+dataset_train/
+dataset_test_noisy/
+dataset_train_cache/
+
+# Experiment outputs, submissions, and downloaded archives
+experiment_runs/
+code/experiment_runs/
+outputs/
+submissions/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+# Logs and temporary generated configs
+*.log
+*.tmp
+configs/task/_auto_*.yaml
+code/configs/task/_auto_*.yaml

@@ -1,0 +1,11 @@
+# member m5: noise [0.005,0.02], subsample 40000. patch 1000 / num_patches 1 == proven E027 (compiles).
+train_transform:
+  augments:
+    - { __target__: subsample, num_samples: 40000 }
+    - { __target__: add_noise, noise_std_min: 0.005, noise_std_max: 0.02 }
+    - { __target__: patch, patch_size: 1000, num_patches: 1, train_cvm_network: False }
+validate_transform:
+  augments:
+    - { __target__: subsample, num_samples: 40000 }
+    - { __target__: add_noise, noise_std_min: 0.005, noise_std_max: 0.02 }
+    - { __target__: patch, patch_size: 1000, num_patches: 1, train_cvm_network: False }

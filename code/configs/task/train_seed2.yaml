@@ -1,0 +1,10 @@
+mode: train
+debug: false
+components:
+  data: train_E030safe_m5_b8
+  transform: vm_E030safe_m5
+  system: iterpfn_seed2
+  model: iterpfn
+loss: { loss: 1.0 }
+optimizer: { __target__: adam, lr: 0.0001 }
+trainer: { epochs: 100 }
